@@ -1,0 +1,9 @@
+.vs/
+x64/
+Debug/
+Release/
+*.user
+admin.txt
+client.txt
+employee.txt
+Id.txt
